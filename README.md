@@ -129,7 +129,6 @@ Accuracy, Precision, Recall, F1-score 등
 정확도는 Roboflow v3의 전체 평가 이미지 기준이며,
 추론 요청 실패 1건을 포함하여 산출하였습니다.
 
-[상세 모델 평가 결과](ai-model/results/comparison_results_v2_v3/summary.csv)
 
 ## 프로젝트 결과 및 의의
 

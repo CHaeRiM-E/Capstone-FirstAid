@@ -1,0 +1,7 @@
+﻿,abrasions,bruise,burn,cut,insect_bites,__FAILED__
+abrasions,23,4,4,1,4,1
+bruise,0,42,0,0,0,0
+burn,0,1,33,1,4,0
+cut,0,0,0,36,0,1
+insect_bites,1,0,4,1,39,0
+__FAILED__,0,0,0,0,0,0

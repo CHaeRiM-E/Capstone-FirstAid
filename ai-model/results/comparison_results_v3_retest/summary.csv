@@ -1,0 +1,3 @@
+﻿model,total_images,correct,failed,accuracy_all_images,macro_precision,macro_recall,macro_f1
+old,203,198,1,0.9754,0.9792,0.9758,0.9772
+final,203,183,1,0.9015,0.9077,0.901,0.9024

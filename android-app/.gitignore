@@ -1,0 +1,27 @@
+# Android / Gradle generated files
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.hprof
+# Local settings and credentials
+local.properties
+google-services.json
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*service-account*.json
+*serviceAccount*.json
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -114,25 +114,22 @@ flowchart TD
 - 혼동행렬 및 주요 분류 성능 지표 분석
 - Roboflow API를 통한 Android 애플리케이션 연동
 
-### 모델 성능 비교
+### 모델 성능 평가
 
-203장의 평가 이미지를 활용하여 모델 버전별
-이미지 분류 성능을 비교하였습니다.
+외상 이미지 분류 모델의 성능을 확인하기 위해
+Accuracy, Precision, Recall, F1-score 등
+다양한 평가 지표를 활용하였습니다.
 
-| 평가 지표 | Roboflow v2 | Roboflow v3 |
-|---|---:|---:|
-| 평가 이미지 수 | 203 | 203 |
-| 정분류 수 | 180 | 183 |
-| Accuracy | 88.67% | 90.15% |
-| Macro F1-score | 88.43% | 90.24% |
+- 평가 이미지 203장을 기반으로 분류 성능 평가
+- Accuracy 90.15%, Macro F1-score 90.24% 기록
+- 혼동행렬을 활용한 외상 유형별 분류 성능 분석
+- 오분류 사례 분석 및 데이터 품질 검토
+- 5-Fold Cross Validation 기반 평가 코드 구현
 
-- Accuracy 1.48%p 향상
-- Macro F1-score 1.81%p 향상
+정확도는 Roboflow v3의 전체 평가 이미지 기준이며,
+추론 요청 실패 1건을 포함하여 산출하였습니다.
 
-Accuracy는 전체 평가 이미지 기준으로 산출하였으며,
-v3의 추론 요청 실패 1건을 포함합니다.
-
-[모델 평가 결과](ai-model/results/comparison_results_v2_v3/summary.csv)
+[상세 모델 평가 결과](ai-model/results/comparison_results_v2_v3/summary.csv)
 
 ## 프로젝트 결과 및 의의
 
